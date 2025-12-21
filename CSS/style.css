@@ -1,3 +1,18 @@
+:root {
+    --primary: rgb(119, 0, 0);
+    --dark: #ffffff;
+    --light: #000000;
+    --gray: #ccc;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+
+
 .profile-img {
     width: 180px;
     border-radius: 50%;
@@ -5,5 +20,37 @@
 }
 
 .profile-img:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 25px rgb(87, 0, 0);
+}
+
+/* TABLE */
+.languages-table {
+    width: 100%;
+    max-width: 900px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(139, 0, 0, 0.6), inset 0 0 20px rgba(139, 0, 0, 0.4);
+}
+.languages-table:hover {
+    box-shadow: 0 10px 20px rgba(139, 0, 0, 0.6), inset 0 0 20px rgba(139, 0, 0, 0.4);
+}
+
+.languages-table th,
+.languages-table td {
+    padding: 12px;
+    text-align: center;
+}
+
+.languages-table thead {
+    background-color: #570000;
+    color: white;
+}
+
+.languages-table tbody tr:nth-child(odd) {
+    background-color: #9c9c9c;
+}
+
+.languages-table tbody tr:nth-child(even) {
+    background-color: #515151;
 }
