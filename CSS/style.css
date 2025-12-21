@@ -210,7 +210,9 @@ h2 {
 .experience-list li:hover {
     transform: translateY(-3px);
 }
-
+.experience-list, .education-list {
+    width: 100%;
+}
 .experience-list li {
     max-width: 900px;
     margin: 10px;
@@ -274,7 +276,14 @@ h2 {
     margin-bottom: 8px;
     text-align: center;
 }
-
+.skills-section {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.skills-column {
+    flex: 1 1 300px;
+}
 .bar {
     background: #555;
     height: 10px;
