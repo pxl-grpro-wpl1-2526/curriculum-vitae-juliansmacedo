@@ -76,3 +76,6 @@ footer .back-to-top {
 footer div {
     margin: 0.3rem 0;
 }
+html {
+    scroll-behavior: smooth;
+}
