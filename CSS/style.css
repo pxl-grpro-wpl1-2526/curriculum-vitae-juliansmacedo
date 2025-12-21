@@ -54,3 +54,25 @@
 .languages-table tbody tr:nth-child(even) {
     background-color: #515151;
 }
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(0, 0, 0);
+    color: #a10000;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+footer .back-to-top {
+    text-decoration: #570000;
+    background-color: rgba(0, 0, 0, 0.53);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+footer div {
+    margin: 0.3rem 0;
+}
