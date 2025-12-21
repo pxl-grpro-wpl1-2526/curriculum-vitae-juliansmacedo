@@ -376,11 +376,15 @@ footer div {
 }
 
 
-/* =======================
-   DESKTOP
-======================= */
-@media (min-width: 576px) {
-    .languages-mobile {
-        display: none;
+/*  DESKTOP */
+@media (min-width: 576px) and (max-width: 991px) {
+    .container {
+        padding: 1.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        padding: 3rem;
     }
 }
