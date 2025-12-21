@@ -15,7 +15,33 @@
 html {
     scroll-behavior: smooth;
 }
+.navbar {
+    position: initial;
+    top: 0;
+    background-color: #000000;
+    padding: 20px 0;
+    border-bottom: 1px solid #570000;
+    z-index: 100;
+    box-shadow: 0 5px 20px rgba(139, 0, 0, 0.4), 0 0 40px rgba(139, 0, 0, 0.4);
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
 
+.navbar a {
+    color: rgb(202, 202, 202);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #570000;
+}
 
 body {
     background: var(--light);
@@ -151,6 +177,24 @@ h2 {
     background-color: #1a1a1a;
 }
 
+/* MOBILE LANGUAGES */
+.languages-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.language-card {
+    background-color: #111;
+    border: 1px solid #8b0000;
+    padding: 9px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
 /* EXPERIENCE */
 .experience-list li {
     max-width: 900px;
@@ -277,4 +321,21 @@ footer div {
     opacity: 0;
     transform: translateY(20px);
     animation: cvFade 0.10s ease-out forwards;
+}
+
+@keyframes cvFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =======================
+   DESKTOP
+======================= */
+@media (min-width: 576px) {
+    .languages-mobile {
+        display: none;
+    }
 }
